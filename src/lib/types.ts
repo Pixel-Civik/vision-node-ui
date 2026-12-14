@@ -17,7 +17,7 @@ export interface KPIResult {
   enters: number;
   exits: number;
   net: number;
-  unique_tracks: number;
+  unique_tracks: number | null;
   days: number;
   enters_per_day: number;
   exits_per_day: number;

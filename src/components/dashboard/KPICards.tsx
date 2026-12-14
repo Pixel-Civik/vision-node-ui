@@ -77,7 +77,9 @@ export function KPICards({ kpis, loading }: { kpis: KPIResult | null; loading: b
       <KPICard
         label="Ingresantes / día"
         value={Math.round(ingresantes_per_day).toLocaleString()}
-        total={`${kpis.unique_tracks.toLocaleString()} trazas únicas · prom. (ent+sal)÷2`}
+        total={kpis.unique_tracks === null
+          ? "Prom. de entradas y salidas · histórico resumido"
+          : `${kpis.unique_tracks.toLocaleString()} trazas únicas · prom. (ent+sal)÷2`}
         accent="#0B1222"
         Icon={Users}
       />

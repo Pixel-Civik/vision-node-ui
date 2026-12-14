@@ -214,7 +214,7 @@ export function TecnicoSection({ kpis, totals, loading, filterValues, opts, onFi
           visitors={totals.visitors}
           pasantes={totals.pasantes}
           conv={totals.conv}
-          uniqueTracks={kpis?.unique_tracks ?? 0}
+          uniqueTracks={kpis?.unique_tracks ?? null}
           days={kpis?.days ?? 1}
           loading={loading}
           compact

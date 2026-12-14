@@ -12,7 +12,7 @@ interface KPIStripProps {
   visitors: number;
   pasantes: number;
   conv: number | null;
-  uniqueTracks: number;
+  uniqueTracks: number | null;
   days?: number;
   loading: boolean;
   compact?: boolean;
@@ -53,8 +53,8 @@ export function KPIStrip({ visitors, pasantes, conv, uniqueTracks, days = 1, loa
     },
     {
       label: "Tracks únicos",
-      value: uniqueTracks.toLocaleString("es-PE"),
-      sub: "IDs de trayectoria detectados",
+      value: uniqueTracks?.toLocaleString("es-PE") ?? "—",
+      sub: uniqueTracks === null ? "Disponible para rangos con detalle" : "IDs de trayectoria detectados",
       accent: "#0B1222",
       Icon: Fingerprint,
     },
